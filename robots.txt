@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://denver-emergency-dental-decisions.hostlyus.com/sitemap.xml
+Sitemap: https://denver-dental-callback.onvoroa.com/sitemap.xml
